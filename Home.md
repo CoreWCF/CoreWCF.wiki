@@ -1,2 +1,2 @@
 ## Useful pages  
-* Community Sync-up meeting
+* [Community sync-up meeting](../Community-Sync-up-meetings)
